@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artemis | Front-end Boutique</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ARTEMIS</div>
+        
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#portfolio">Projetos</a></li>
+                <li><a href="#contato" class="nav-btn">Conversar</a></li>
+            </ul>
+
+            <div class="theme-switch-wrapper">
+                <label class="theme-switch" for="checkbox">
+                    <input type="checkbox" id="checkbox" />
+                    <div class="slider round"></div>
+                </label>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span class="subtitle">Design & Desenvolvimento Web</span>
+                <h1>Transformando visões em <br><i>experiências digitais</i>.</h1>
+                <p>Especialista em criar interfaces elegantes, responsivas e focadas na experiência da mulher empreendedora.</p>
+                <div class="hero-btns">
+                    <a href="#portfolio" class="btn-outline">Ver Portfólio</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=600" alt="Profissional Front-end">
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio">
+            <div class="section-header">
+                <h2>Curadoria de Projetos</h2>
+                <p>Uma seleção de trabalhos que unem estética e performance.</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=400');"></div>
+                    <div class="card-info">
+                        <h3>E-commerce Minimalista</h3>
+                        <p>UX/UI Design & React</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&q=80&w=600');"></div>
+                    <div class="card-info">
+                        <h3>Plataforma de Bem-Estar</h3>
+                        <p>JavaScript Vanilla & API</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="faq-container">
+                <span class="subtitle">Dúvidas</span>
+                <h2>Perguntas Frequentes</h2>
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-btn" aria-expanded="false">
+                            <span>Como funciona o processo de criação?</span>
+                            <span class="icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Iniciamos com um briefing detalhado, seguido pelo design da interface e finalizamos com o desenvolvimento em código limpo e otimizado.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-btn" aria-expanded="false">
+                            <span>O site será responsivo?</span>
+                            <span class="icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Sim, todos os projetos são "Mobile First", garantindo uma experiência impecável em celulares, tablets e computadores.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer" id="contato">
+        <div class="footer-content">
+            <h2>Pronta para elevar sua marca?</h2>
+            <p>Disponível para novos projetos e colaborações.</p>
+            <a href="mailto:ola@artemis.com.br" class="email-link">ola@artemis.com.br</a>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Artemis Boutique. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

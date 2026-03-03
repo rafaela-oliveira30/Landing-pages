@@ -1,0 +1,185 @@
+:root{
+  --bg:#fdf9f9;
+  --dark:#111;
+  --gold:#b76e79;
+}
+
+body{
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:#222;
+  overflow-x:hidden;
+  transition:0.4s;
+}
+
+body.dark{
+  background:#111;
+  color:#eee;
+}
+
+h1,h2{
+  font-family:'Playfair Display',serif;
+}
+
+.header{
+  position:fixed;
+  width:100%;
+  padding:25px 8%;
+  display:flex;
+  justify-content:space-between;
+  backdrop-filter:blur(12px);
+  background:rgba(255,255,255,0.6);
+  z-index:1000;
+}
+
+body.dark .header{
+  background:rgba(0,0,0,0.6);
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:inherit;
+}
+
+.hero{
+  height:100vh;
+  background:url("https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9") center/cover fixed;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+}
+
+.hero-content h1{
+  font-size:4rem;
+}
+
+.btn{
+  padding:15px 40px;
+  border-radius:40px;
+  border:none;
+  background:var(--gold);
+  color:white;
+  cursor:pointer;
+  margin-top:30px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+}
+
+.section{
+  padding:150px 8%;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+
+.section img{
+  width:100%;
+  border-radius:20px;
+  transition:0.6s;
+}
+
+.section img:hover{
+  transform:scale(1.08);
+}
+
+.boutique{
+  text-align:center;
+  display:block;
+}
+
+.products{
+  display:flex;
+  gap:40px;
+  justify-content:center;
+  margin-top:60px;
+}
+
+.product{
+  position:relative;
+  overflow:hidden;
+  border-radius:20px;
+}
+
+.product img{
+  width:350px;
+  height:450px;
+  object-fit:cover;
+  transition:0.6s;
+}
+
+.product:hover img{
+  transform:scale(1.1);
+}
+
+.overlay{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  background:rgba(0,0,0,0.5);
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+
+.gallery{
+  display:flex;
+  gap:20px;
+  padding:120px 8%;
+}
+
+.gallery img{
+  width:33%;
+  border-radius:20px;
+  transition:0.5s;
+}
+
+.gallery img:hover{
+  transform:scale(1.05);
+}
+
+.contact{
+  padding:150px 8%;
+  text-align:center;
+  background:var(--gold);
+  color:white;
+}
+
+.cursor{
+  width:20px;
+  height:20px;
+  border:2px solid var(--gold);
+  border-radius:50%;
+  position:fixed;
+  pointer-events:none;
+  transform:translate(-50%,-50%);
+  transition:0.1s;
+}
+
+@media(max-width:900px){
+  .section{
+    grid-template-columns:1fr;
+  }
+  .products{
+    flex-direction:column;
+    align-items:center;
+  }
+  .gallery{
+    flex-direction:column;
+  }
+  .gallery img{
+    width:100%;
+  }
+}

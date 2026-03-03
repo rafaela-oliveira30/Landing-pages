@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Floré · bem-estar digital consciente</title>
+    <!-- Fontes elegantes e modernas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- CSS principal (link externo) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER TRANSPARENTE E LEVE -->
+    <header class="site-header">
+        <div class="container header-flex">
+            <div class="logo">
+                <a href="#"><span class="logo-icon">✧</span> floré</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#beneficios">benefícios</a></li>
+                    <li><a href="#depoimentos">histórias</a></li>
+                    <li><a href="#planos">planos</a></li>
+                    <li><a href="#blog" class="link-blog">blog</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#" class="btn-outline">entrar</a>
+                <a href="#planos" class="btn-solid">começar</a>
+            </div>
+            <!-- menu mobile (hambúrguer) -->
+            <button class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+        <!-- menu mobile dropdown -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a href="#beneficios">benefícios</a></li>
+                <li><a href="#depoimentos">histórias</a></li>
+                <li><a href="#planos">planos</a></li>
+                <li><a href="#blog">blog</a></li>
+                <li class="mobile-actions">
+                    <a href="#" class="btn-outline">entrar</a>
+                    <a href="#planos" class="btn-solid">começar</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO MODERNO COM EFEITO PARALLAX SUAVE -->
+        <section class="hero" id="hero">
+            <div class="container hero-grid">
+                <div class="hero-text fade-in">
+                    <span class="badge">✨ lançamento outono 2025</span>
+                    <h1>Bem-estar digital <br>com alma <span class="italic">feminina</span></h1>
+                    <p class="hero-subtitle">Um espaço de autocuidado e equilíbrio para mulheres que desejam usar a tecnologia de forma consciente, produtiva e inspiradora.</p>
+                    <div class="hero-cta">
+                        <a href="#planos" class="btn-large">comece sua jornada <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#beneficios" class="btn-link">descobrir mais</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div><span>+10k</span> <small>mulheres</small></div>
+                        <div><span>98%</span> <small>aprovam</small></div>
+                        <div><span>4.9★</span> <small>app store</small></div>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in-delay">
+                    <div class="card-float">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23f9eef5' /%3E%3Cpath d='M30 50 Q40 30 60 30 Q80 30 75 50 Q70 70 50 70 Q30 70 30 50' fill='%23f5d7e8' /%3E%3Ccircle cx='40' cy='45' r='4' fill='%23944e7c' /%3E%3Ccircle cx='60' cy='45' r='4' fill='%23944e7c' /%3E%3Cpath d='M45 60 Q50 68 55 60' stroke='%23944e7c' stroke-width='2' fill='none' /%3E%3C/svg%3E"
+                             alt="ilustração feminina suave" class="float-image">
+                        <div class="floating-card card1"><i class="fa-regular fa-moon"></i> sono reparador</div>
+                        <div class="floating-card card2"><i class="fa-regular fa-heart"></i> autocuidado</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-wave">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120"><path fill="#ffffff" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path></svg>
+            </div>
+        </section>
+
+        <!-- SEÇÃO BENEFÍCIOS COM CARDS HOVER -->
+        <section class="benefits" id="beneficios">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">caminhos suaves</span>
+                    <h2>Por dentro do <span class="highlight">Floré</span></h2>
+                    <p>Funcionalidades criadas para tornar sua relação com a tecnologia mais leve e significativa.</p>
+                </div>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="icon-circle"><i class="fa-regular fa-clock"></i></div>
+                        <h3>Pausas conscientes</h3>
+                        <p>Lembretes suaves para respirar, alongar e reconectar com você durante o dia.</p>
+                        <div class="card-hover-effect"></div>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="icon-circle"><i class="fa-regular fa-star"></i></div>
+                        <h3>Diário de gratidão</h3>
+                        <p>Registre pequenos momentos e receba insights baseados no seu bem-estar.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="icon-circle"><i class="fa-regular fa-hand-peace"></i></div>
+                        <h3>Comunidade suporte</h3>
+                        <p>Grupos exclusivos para trocar experiências com outras mulheres.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="icon-circle"><i class="fa-regular fa-sun"></i></div>
+                        <h3>Rituais matinais</h3>
+                        <p>Áudios e meditações curtas para começar o dia com foco e calma.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DEPOIMENTOS (CARROSSEL SIMPLES COM JS) -->
+        <section class="testimonials" id="depoimentos">
+            <div class="container">
+                <div class="section-header light">
+                    <span class="overline">vozes que inspiram</span>
+                    <h2>quem já floresceu <span class="italic">por aqui</span></h2>
+                </div>
+                <div class="testimonial-carousel">
+                    <button class="carousel-btn prev" aria-label="Depoimento anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="carousel-track-container">
+                        <ul class="carousel-track">
+                            <li class="carousel-slide current-slide">
+                                <div class="testimonial-card">
+                                    <div class="stars">★★★★★</div>
+                                    <p class="quote">“O Floré transformou minhas manhãs. As pausas conscientes me ajudaram a reduzir a ansiedade e me sinto muito mais produtiva.”</p>
+                                    <div class="author">
+                                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='15' r='10' fill='%23cfa0b7'/%3E%3Ccircle cx='20' cy='33' r='12' fill='%23cfa0b7'/%3E%3C/svg%3E" alt="avatar">
+                                        <div><strong>Mariana L.</strong><span> · usuária há 6 meses</span></div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="carousel-slide">
+                                <div class="testimonial-card">
+                                    <div class="stars">★★★★★</div>
+                                    <p class="quote">“Finalmente um app que entende a mulher contemporânea. A comunidade é acolhedora e o design é um abraço.”</p>
+                                    <div class="author">
+                                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='15' r='10' fill='%23b8a1b1'/%3E%3Ccircle cx='20' cy='33' r='12' fill='%23b8a1b1'/%3E%3C/svg%3E" alt="avatar">
+                                        <div><strong>Juliana R.</strong><span> · 1 ano de jornada</span></div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="carousel-slide">
+                                <div class="testimonial-card">
+                                    <div class="stars">★★★★★</div>
+                                    <p class="quote">“Uso os rituais matinais todos os dias. Me ajudou a criar consistência sem pressão. Simplesmente amooo 💖”</p>
+                                    <div class="author">
+                                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='15' r='10' fill='%23a88b9c'/%3E%3Ccircle cx='20' cy='33' r='12' fill='%23a88b9c'/%3E%3C/svg%3E" alt="avatar">
+                                        <div><strong>Camila S.</strong><span> · 3 meses</span></div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="carousel-btn next" aria-label="Próximo depoimento"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                <div class="carousel-dots"></div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO PLANOS (CARDS COM TOGGLE MENSAL/ANUAL USANDO JS) -->
+        <section class="pricing" id="planos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">investimento em você</span>
+                    <h2>planos que <span class="highlight">florescem</span> com você</h2>
+                </div>
+                <div class="pricing-toggle">
+                    <span class="toggle-label monthly-label active">mensal</span>
+                    <label class="switch">
+                        <input type="checkbox" id="pricingSwitch">
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="toggle-label yearly-label">anual <span class="save-badge">economize 30%</span></span>
+                </div>
+                <div class="pricing-grid">
+                    <!-- card essencial -->
+                    <div class="pricing-card">
+                        <h3>essencial</h3>
+                        <p class="price" id="priceEssencial">R$ 19,90</p>
+                        <p class="period" id="periodEssencial">/mês</p>
+                        <ul class="features">
+                            <li><i class="fa-regular fa-circle-check"></i> Pausas conscientes</li>
+                            <li><i class="fa-regular fa-circle-check"></i> Diário de gratidão</li>
+                            <li><i class="fa-regular fa-circle-check"></i> 1 ritual semanal</li>
+                            <li class="disabled"><i class="fa-regular fa-circle"></i> Comunidade</li>
+                        </ul>
+                        <a href="#" class="btn-card">começar essencial</a>
+                    </div>
+                    <!-- card florescer (destaque) -->
+                    <div class="pricing-card highlight">
+                        <div class="badge-must">mais escolhido</div>
+                        <h3>florescer</h3>
+                        <p class="price" id="priceFlorescer">R$ 29,90</p>
+                        <p class="period" id="periodFlorescer">/mês</p>
+                        <ul class="features">
+                            <li><i class="fa-regular fa-circle-check"></i> Tudo do essencial</li>
+                            <li><i class="fa-regular fa-circle-check"></i> Rituais completos</li>
+                            <li><i class="fa-regular fa-circle-check"></i> Acesso à comunidade</li>
+                            <li><i class="fa-regular fa-circle-check"></i> Sessões ao vivo</li>
+                        </ul>
+                        <a href="#" class="btn-card highlight-btn">começar florescer</a>
+                    </div>
+                    <!-- card bem-estar total -->
+                    <div class="pricing-card">
+                        <h3>bem-estar total</h3>
+                        <p class="price" id="priceTotal">R$ 49,90</p>
+                        <p class="period" id="periodTotal">/mês</p>
+                        <ul class="features">
+                            <li><i class="fa-regular fa-circle-check"></i> Tudo do florescer</li>
+                            <li><i class="fa-regular fa-circle-check"></i> Sessões individuais</li>
+                            <li><i class="fa-regular fa-circle-check"></i> Consultoria com especialistas</li>
+                            <li><i class="fa-regular fa-circle-check"></i> Prioridade em eventos</li>
+                        </ul>
+                        <a href="#" class="btn-card">começar total</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOG TEASER -->
+        <section class="blog" id="blog">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">inspiração diária</span>
+                    <h2>do <span class="highlight">blog floré</span></h2>
+                </div>
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <div class="blog-img" style="background-color: #edd9e8;"></div>
+                        <div class="blog-content">
+                            <span class="blog-tag">autocuidado</span>
+                            <h4>5 rituais para reduzir o estresse digital</h4>
+                            <p>Pequenas atitudes para transformar suas tardes...</p>
+                            <a href="#">ler mais <i class="fa-regular fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-img" style="background-color: #f2e1e6;"></div>
+                        <div class="blog-content">
+                            <span class="blog-tag">mindfulness</span>
+                            <h4>Como criar uma rotina matinal com intenção</h4>
+                            <p>Comece o dia conectada com o que importa...</p>
+                            <a href="#">ler mais <i class="fa-regular fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-img" style="background-color: #f0d9e0;"></div>
+                        <div class="blog-content">
+                            <span class="blog-tag">comunidade</span>
+                            <h4>Histórias reais: mulheres que floresceram</h4>
+                            <p>Conheça a jornada de superação da Ana...</p>
+                            <a href="#">ler mais <i class="fa-regular fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER / CHAMADA FINAL -->
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-card">
+                    <h2>receba um <span class="italic">acalanto</span> na sua caixa de entrada</h2>
+                    <p>Dicas, novidades e conteúdos exclusivos para sua jornada de bem-estar digital.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Seu e-mail" required>
+                        <button type="submit">inscrever <i class="fa-regular fa-paper-plane"></i></button>
+                    </form>
+                    <small>respeitamos sua caixa de entrada ♡</small>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER LEVE -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">✧ floré</div>
+                    <p>Tecnologia com propósito feminino.</p>
+                    <div class="social">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                        <a href="#" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h5>floré</h5>
+                    <ul><li><a href="#">sobre</a></li><li><a href="#">app</a></li><li><a href="#">blog</a></li></ul>
+                </div>
+                <div class="footer-links">
+                    <h5>ajuda</h5>
+                    <ul><li><a href="#">faq</a></li><li><a href="#">contato</a></li><li><a href="#">privacidade</a></li></ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Floré – todas as sementes plantadas com carinho.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ARQUIVO JS EXTERNO -->
+    <script src="script.js"></script>
+</body>
+</html>

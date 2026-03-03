@@ -1,0 +1,305 @@
+/* ==================================================
+   VARIÁVEIS
+================================================== */
+
+:root {
+    --primary: #d8a7b1;
+    --soft: #fdf6f8;
+    --rose: #b76e79;
+    --text: #333;
+  }
+  
+  /* ==================================================
+     RESET
+  ================================================== */
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--soft);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+  
+  /* ==================================================
+     FUNDO PATINHAS
+  ================================================== */
+  
+  .paws {
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    top: -50%;
+    left: -50%;
+    pointer-events: none;
+    opacity: 0.08;
+    z-index: -1;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23b76e79' fill-opacity='0.4'%3E%3Ccircle cx='30' cy='30' r='6'/%3E%3Ccircle cx='20' cy='20' r='4'/%3E%3Ccircle cx='40' cy='20' r='4'/%3E%3Ccircle cx='22' cy='38' r='4'/%3E%3Ccircle cx='38' cy='38' r='4'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 80px 80px;
+    animation: movePaws 40s linear infinite;
+  }
+  
+  @keyframes movePaws {
+    from { transform: translate(0, 0); }
+    to { transform: translate(200px, 200px); }
+  }
+  
+  /* ==================================================
+     BOTÕES (PADRÃO GLOBAL - NÃO SOBRESCREVER)
+  ================================================== */
+  
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  
+    padding: 14px 24px;
+    border-radius: 50px;
+    border: none;
+  
+    background: linear-gradient(135deg, var(--rose), #e8b4bc);
+    color: white;
+  
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+  
+    cursor: pointer;
+    transition: all 0.4s ease;
+  
+    box-shadow: 0 10px 25px rgba(183,110,121,0.25);
+    text-decoration: none; /* 🔥 REMOVE SUBLINHADO */
+    width: fit-content; 
+  }
+  
+  .btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(183,110,121,0.35);
+  }
+  
+  /* ==================================================
+     HEADER
+  ================================================== */
+  
+  .header {
+    position: fixed;
+    width: 100%;
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(12px);
+    background: rgba(255,255,255,0.75);
+    z-index: 1000;
+  }
+  
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--rose);
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    position: relative;
+  }
+  
+  .nav-links a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: var(--rose);
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: 0.4s;
+  }
+  
+  .nav-links a:hover::after {
+    width: 100%;
+  }
+  
+  /* ==================================================
+     HERO
+  ================================================== */
+  
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 150px 8% 100px;
+    gap: 60px;
+  }
+  
+  .hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 520px;
+  }
+  
+  .hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+  }
+  
+  .hero-subtitle {
+    display: flex;
+    gap: 10px;
+    font-weight: 300;
+    line-height: 1.8;
+  }
+  
+  .paw-inline {
+    font-size: 18px;
+    margin-top: 4px;
+    animation: floatPaw 3s ease-in-out infinite;
+  }
+  
+  @keyframes floatPaw {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+  
+  /* HERO IMAGE */
+  
+  .hero-image {
+    max-width: 450px;
+  }
+  
+  .polaroid {
+    background: white;
+    padding: 15px 15px 35px;
+    border-radius: 18px;
+    box-shadow: 0 25px 50px rgba(183,110,121,0.25);
+    transform: rotate(-2deg);
+    transition: 0.5s;
+    text-align: center;
+  }
+  
+  .polaroid:hover {
+    transform: rotate(0deg) scale(1.03);
+  }
+  
+  .polaroid img {
+    width: 100%;
+    border-radius: 12px;
+  }
+  
+  .caption {
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--rose);
+    font-style: italic;
+  }
+  
+  /* ==================================================
+     SEÇÕES
+  ================================================== */
+  
+  .section {
+    padding: 100px 8%;
+    text-align: center;
+  }
+  
+  .section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 50px;
+  }
+  
+  /* ==================================================
+     CARDS
+  ================================================== */
+  
+  .cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .card {
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    padding: 45px 30px;
+    width: 280px;
+    border: 1px solid rgba(183,110,121,0.3);
+    box-shadow: 0 25px 50px rgba(183,110,121,0.15);
+    transition: all 0.5s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 35px 70px rgba(183,110,121,0.25);
+  }
+  
+  .icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+  
+  .card h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+  }
+  
+  .card p {
+    font-weight: 300;
+    line-height: 1.6;
+  }
+  
+  /* ==================================================
+     ABOUT / CONTACT
+  ================================================== */
+  
+  #about {
+    background: white;
+    border-radius: 40px;
+    margin: 0 8%;
+    box-shadow: 0 20px 50px rgba(183,110,121,0.1);
+  }
+  
+  #contact {
+    padding-bottom: 120px;
+  }
+  
+  /* ==================================================
+     FOOTER
+  ================================================== */
+  
+  footer {
+    padding: 40px 0;
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+  }
+  
+  /* ==================================================
+     SCROLL REVEAL
+  ================================================== */
+  
+  .reveal {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: 1s ease;
+  }
+  
+  .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
